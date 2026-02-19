@@ -11,18 +11,21 @@ Before submitting your responses, use a spell checker / AI to ensure that you ha
 Functions like `fetch()` are "asynchronous". Explain what that means and why it is so important to be able to execute code asynchronously?
 
 **Your Answer:**
-
+Asynchronous code allows the rest of the program to execute while the first task is still being completed, so other tasks can run before the first task finishes. Asynchronous code is important because it is needed for APIs, such as loading posts. Without asynchronous code, our application would freeze while waiting for data to load.
 
 ## Question 2: GET vs. POST
 
 What is the difference between a `GET` request and a `POST` request? Provide examples in real world applications where each might be used under the hood?
 
 **Your Answer:**
-
+A 'GET' request sends data through the URL and is typically used for loading a webpage or searching for information, whereas a 'POST' request sends data to create or modify information, such as creating an account or submitting a form.
 
 ## Question 3: What is Vite and Why Use It?
 
 What is Vite? What problem does it solve? And are there alternatives?
 
 **Your Answer:**
+USED AI TO MAKE RESPONSE MORE TECHNICAL
+
+Vite is a development server and build tool that enables fast module loading and hot module replacement during application development, allowing developers to see updates in real time. Alternative development and build tools include Parcel and esbuild, which also provide bundling and performance optimization features.
 
